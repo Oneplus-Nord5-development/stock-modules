@@ -86,7 +86,7 @@ def _define_modules_for_target_variant(target, variant):
             ":wlan-platform-headers",
         ]
         if target != "anorak":
-            deps.append("//vendor/qcom/opensource/securemsm-kernel:{}_smcinvoke_dlkm".format(tv))
+            deps.append("//sm8650-modules/qcom/opensource/securemsm-kernel:{}_smcinvoke_dlkm".format(tv))
 
         ddk_module(
             name = "{}_cnss2".format(tv),

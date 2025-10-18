@@ -8,8 +8,8 @@ def define_modules(target, variant):
 
     if target == "pineapple":
        copts.append("-DNFC_SECURE_PERIPHERAL_ENABLED")
-       deps += ["//vendor/qcom/opensource/securemsm-kernel:smcinvoke_kernel_headers",
-                "//vendor/qcom/opensource/securemsm-kernel:{}_smcinvoke_dlkm".format(tv)
+       deps += ["//sm8650-modules/qcom/opensource/securemsm-kernel:smcinvoke_kernel_headers",
+                "//sm8650-modules/qcom/opensource/securemsm-kernel:{}_smcinvoke_dlkm".format(tv)
        ]
 
     ddk_module(

@@ -14,7 +14,7 @@ ifneq (,$(call is-board-platform-in-list2,pitti))
 TARGET_SYNX_ENABLE := false
 endif
 ifeq ($(TARGET_SYNX_ENABLE),true)
-SYNX_BLD_DIR := $(TOP)/vendor/qcom/opensource/synx-kernel
+SYNX_BLD_DIR := $(TOP)/sm8650-modules/qcom/opensource/synx-kernel
 
 
 # Build synx-driver.ko
